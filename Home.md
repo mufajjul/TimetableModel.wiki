@@ -1,0 +1,3 @@
+Welcome to the TimetableModel wiki!
+
+To be completed ....
